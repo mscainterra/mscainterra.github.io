@@ -287,3 +287,18 @@ a:focus-visible{outline:2px solid var(--ochre);outline-offset:4px}
 .social-icon svg{width:23px;height:23px}
 @media(max-width:980px){.funding-section .funding-grid{grid-template-columns:1fr;gap:24px}.partner-logos{justify-content:center}}
 @media(max-width:700px){.main-nav svg.nav-icon{width:28px;height:28px}.partner-logos img{max-width:145px;max-height:65px}.partner-logos a:last-child img{max-width:185px}.funding-emblem{height:115px}}
+
+/* v5: explicit header and footer layout */
+.site-header .main-nav svg.nav-icon { width:32px; height:32px; fill:none; stroke:currentColor; stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round; }
+.site-header .main-nav svg.nav-icon * { fill:none; stroke:currentColor; }
+.site-footer .footer-partners { display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center; gap:32px; }
+.site-footer .partner-logos { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)) minmax(0,1.25fr); align-items:center; gap:24px; width:100%; }
+.site-footer .partner-logos a { display:flex; align-items:center; justify-content:center; background:transparent; border:0; box-shadow:none; padding:0; min-width:0; }
+.site-footer .partner-logos img { background:transparent; filter:none; opacity:1; width:100%; height:76px; max-width:170px; max-height:76px; object-fit:contain; }
+.site-footer .partner-logos a:last-child img { width:100%; max-width:210px; }
+.site-footer .social-area { display:flex; flex-direction:column; align-items:center; gap:10px; }
+.site-footer .social-label { margin:0; text-align:center; }
+.site-footer .social-links { display:flex; flex-direction:row; flex-wrap:nowrap; align-items:center; justify-content:center; gap:12px; }
+.site-footer .social-icon { flex:0 0 42px; width:42px; height:42px; }
+@media(max-width:760px){ .site-footer .footer-partners { grid-template-columns:1fr; justify-items:center; } .site-footer .partner-logos { gap:12px; } .site-footer .partner-logos img { height:60px; } }
+@media(max-width:480px){ .site-footer .partner-logos { grid-template-columns:repeat(2,minmax(0,1fr)); } .site-header .main-nav svg.nav-icon { width:28px; height:28px; } }
