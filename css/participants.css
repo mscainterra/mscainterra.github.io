@@ -1,0 +1,20 @@
+/* Participants-only styles; shared header and footer remain in style.css. */
+.participants-page .participant-intro {padding-block:65px;text-align:center;}
+.participants-page .participant-intro p {margin:18px auto 0;max-width:700px;color:var(--muted);}
+.participants-page .participant-section {padding-block:65px;}
+.participants-page .participant-section h2 {font-size:clamp(1.9rem,3.5vw,3rem);margin-bottom:32px;}
+.participant-list {display:grid;gap:0;}
+.participant-row {display:grid;grid-template-columns:200px minmax(0,1fr);gap:38px;align-items:center;padding-block:28px;border-bottom:1px solid var(--line);}
+.participant-row:last-child {border-bottom:0;}
+.participant-photo {width:200px;height:200px;aspect-ratio:1;object-fit:cover;object-position:center;border-radius:14px;background:var(--sand);}
+.participant-copy h3 {font-size:1.55rem;color:var(--deep-brown);line-height:1.2;margin:0 0 7px;}
+.participant-copy p {margin:10px 0;max-width:76ch;}
+.participant-copy .participant-role {color:var(--terracotta);font-weight:700;font-size:.95rem;margin:0 0 12px;}
+.participant-links {display:flex;flex-wrap:wrap;gap:8px 12px;margin-top:17px;}
+.participant-links a {font-size:.85rem;color:var(--burgundy);border:1px solid var(--line);border-radius:5px;padding:5px 10px;text-decoration:none;background:var(--paper);}
+.participant-links a:hover,.participant-links a:focus-visible {text-decoration:underline;border-color:var(--terracotta);}
+.institution-logo {display:grid;place-items:center;width:200px;min-height:125px;padding:14px;}
+.institution-logo img {width:100%;height:120px;object-fit:contain;filter:none;}
+.institution-row h3 a {text-decoration:none;}
+.institution-row h3 a:hover {text-decoration:underline;}
+@media(max-width:650px){.participant-row{grid-template-columns:1fr;gap:20px;}.participant-photo{width:160px;height:160px;}.participants-page .participant-section{padding-block:45px;}.institution-logo{padding:0;min-height:90px;}.institution-logo img{height:90px;}}
