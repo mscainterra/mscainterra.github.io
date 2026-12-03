@@ -1,0 +1,25 @@
+/* News page only. Shared header and footer are controlled by style.css. */
+.news-page .news-intro { padding-block: 65px; text-align: center; }
+.news-page .news-intro .page-title { margin-inline: auto; }
+.news-page .news-intro p { margin: 18px auto 0; max-width: 700px; color: var(--muted); }
+.news-page .news-feed { padding-block: 65px; }
+.news-page .news-list { display: grid; gap: 0; border-top: 1px solid var(--line); }
+.news-page .news-entry { display: grid; grid-template-columns: 150px minmax(0, 260px) minmax(0, 1fr); gap: 32px; align-items: start; padding-block: 32px; border-bottom: 1px solid var(--line); }
+.news-page .news-entry-meta { display: grid; gap: 7px; align-content: start; color: var(--muted); font-size: .9rem; }
+.news-page .news-entry-meta time { color: var(--terracotta); font-weight: 800; }
+.news-page .news-image { aspect-ratio: 4 / 3; width: 100%; overflow: hidden; border-radius: 14px; background: var(--cream); }
+.news-page .news-image img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.news-page .news-image-logo { padding: 22px; display: grid; place-items: center; }
+.news-page .news-image-logo img { object-fit: contain; }
+.news-page .news-copy { align-self: center; min-width: 0; }
+.news-page .news-copy h2 { font-size: clamp(1.65rem, 3vw, 2.2rem); margin: 0 0 12px; }
+.news-page .news-copy p { margin: 0; max-width: 76ch; }
+@media (max-width: 900px) {
+  .news-page .news-entry { grid-template-columns: minmax(0, 220px) minmax(0, 1fr); gap: 18px 26px; }
+  .news-page .news-entry-meta { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 8px 18px; }
+}
+@media (max-width: 600px) {
+  .news-page .news-intro, .news-page .news-feed { padding-block: 45px; }
+  .news-page .news-entry { grid-template-columns: minmax(0, 1fr); gap: 18px; }
+  .news-page .news-image { max-width: 360px; }
+}
